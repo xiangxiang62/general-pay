@@ -1,0 +1,1 @@
+package com.paymall.domain.dataobject;
