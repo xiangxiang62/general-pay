@@ -8,6 +8,9 @@
 .idea/**/dictionaries
 .idea/**/shelf
 
+# config
+application-local.yml
+
 # Generated files
 .idea/**/contentModel.xml
 
