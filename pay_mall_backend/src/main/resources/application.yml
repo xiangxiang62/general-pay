@@ -2,6 +2,8 @@ spring:
   config:
     name: pay-mall-mvc
   profiles:
+    active: local
 #    active: prod
-    active: dev
+#    active: dev
+
 
