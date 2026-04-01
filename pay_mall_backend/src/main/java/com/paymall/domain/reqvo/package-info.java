@@ -1,1 +1,0 @@
-package com.paymall.domain.reqvo;
