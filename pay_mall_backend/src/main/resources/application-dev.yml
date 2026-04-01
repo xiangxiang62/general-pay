@@ -21,3 +21,11 @@ spring:
 mybatis:
   mapper-locations: classpath:/mybatis/mapper/*.xml
   config-location:  classpath:/mybatis/config/mybatis-config.xml
+
+#微信公众号对接
+weixin:
+  config:
+    app-id: wx8eef123123126f0912374f25ec5
+    app-secret: 38268ba31231230f882133160e0244dc170fcd81cb
+    origin-id: gh_9f728213123333117678b
+    token: mohan123
